@@ -1,4 +1,1 @@
-#Home
-#Research
-* Git
-* Wikidata
+*Home
