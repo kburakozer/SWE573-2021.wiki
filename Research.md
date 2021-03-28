@@ -1,3 +1,3 @@
-# Research
+
 * Git
 * Wikidata
