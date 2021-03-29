@@ -1,1 +1,3 @@
-This is wikidata
+Wikidata is one of the largest open source data services where people can find data on almost anything. The important feature of wiki data is that every data has a unique identifier and it holds data as linked to each other.
+
+Wikidata has its own query service called Sparql which offers users a convenient way of querying information. Therefore, it is a good database for researchers because it is possible to extract big datasets with the tool provided. Furthermore, it can also be used with software applications and web pages.
