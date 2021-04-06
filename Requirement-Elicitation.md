@@ -15,7 +15,7 @@ This project will be about querying medical literature via a free search engine 
         5.1 Semantic tags shall associate the document with URL from wikidata.
 
 
-**QUESTIONS*
+**QUESTIONS**
 
     1) Is it possible to search documents without signing in?
     2) Will there be premium features which will be subject to paid subscription?
