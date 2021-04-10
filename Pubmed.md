@@ -1,1 +1,1 @@
-Will be updated
+Pubmed is a service where people can search for medical documents for free. Research on medical topics, articles and new developments can be found in this service.
