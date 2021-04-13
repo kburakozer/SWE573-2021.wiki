@@ -1,4 +1,4 @@
-Scenario 1
+Scenario 1  
 Tarik Arslan is a 50 years old doctor who occasionally searches for documents in medical science domain. He is married and has a kid. He currently works for a hospital. One day, he encounters a patient whose symptoms seem to be unknown by the doctor. Therefore, he wants to search for new articles on cervical disk hernia. 
 1)	Tarik goes home after work and wants to research cervical disk hernia.
 2)	He logs in the system and writes “cervical disk hernia” in search bar and hits the enter.
