@@ -1,0 +1,36 @@
+Scenario 1
+Tarik Arslan is a 50 years old doctor who occasionally searches for documents in medical science domain. He is married and has a kid. He currently works for a hospital. One day, he encounters a patient whose symptoms seem to be unknown by the doctor. Therefore, he wants to search for new articles on cervical disk hernia. 
+1)	Tarik goes home after work and wants to research cervical disk hernia.
+2)	He logs in the system and writes “cervical disk hernia” in search bar and hits the enter.
+3)	The system searches for the keyword “cervical disk hernia” and brings the results.
+4)	The doctor starts checking the results one by one. He wants to make sure that the system should bring results pertaining to the whole keyword, not part of it. It is important for him because each word in the keyword might relate to different type of ailment.
+5)	 As he is familiar to the research on the domain conducted years ago, he wants to filter the search results by year.
+6)	After filtering the results, he manages to find new research conducted in the domain. 
+7)	He saves the document he finds helpful so that he can access the same document whenever he wants.
+
+
+Scenario 2
+
+Atakan Yilmaz is a 40 years old scientist who conduct research on various topics in medical science domain. He is working on a project where he wants to find association between death rate of covid cases and vitamin d deficiency. He wants to tag the documents with proper labels by associating them with wikidata entries.
+1)	Atakan yilmaz logs in the system at the office and searches for the document he wants to analyze.
+2)	After the results appears on the screen he starts reading the abstracts one by one.
+3)	He finds that some of the abstracts are useful in his research; therefore he wants to tag them with proper labels so that other researchers who wants to search for documents with tags can use those tags.
+4)	When he clicks the related document the system offers him the functionality to label the document. He clicks the tag button and a new box opens.
+5)	He can choose tags from the list which was prepared by the system automatically by checking the most used tags. Otherwise, he can create his own tag by clicking new tag button.
+6)	He clicks the new tag button and the system ask him the name of the tag.
+7)	After he chooses the proper tag name he wants to associate the tag with wikidata entry. Therefore, he copies the address of the related wikidata URL adress to the box in the system.
+8)	After he enters the wikidata address to the system he click the confirm button.
+9)	When the process is finalizes he can see the tags he entered.
+
+
+Scenario 3
+
+Seda Yardimci is a medical student who studies neurology at a reputable university. She wants to follow scientists so that she can be notified about the activities of those scientists.
+1)	Seda logs in the system and searches for documents by using keywords.
+2)	She browse through the results and checks the tags that she thinks are relevant to the topic she wants to research.
+3)	When a document is relevant to her research topic she wants to check who tagged the document.
+4)	She clicks on the document and a new page opens.
+5)	In the page she finds the account names who provided the tags.
+6)	She clicks the account name and a profile page opens.
+7)	She clicks the follow button to be notified about the activities of the account.
+8)	When the account she follows tags another document or follows another account, she is notified.
