@@ -34,3 +34,6 @@ Seda Yardimci is a medical student who studies neurology at a reputable universi
 6)	She clicks the account name and a profile page opens.
 7)	She clicks the follow button to be notified about the activities of the account.
 8)	When the account she follows tags another document or follows another account, she is notified.
+
+
+
