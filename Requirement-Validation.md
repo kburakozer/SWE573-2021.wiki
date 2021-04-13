@@ -35,5 +35,8 @@ Seda Yardimci is a medical student who studies neurology at a reputable universi
 7)	She clicks the follow button to be notified about the activities of the account.
 8)	When the account she follows tags another document or follows another account, she is notified.
 
+![](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Home.JPG)
 
+![](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Search.JPG)
 
+![](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Document.JPG)
