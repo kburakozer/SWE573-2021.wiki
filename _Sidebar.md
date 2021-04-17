@@ -2,7 +2,7 @@
 * [Weekly Effort](https://github.com/kburakozer/SWE573-2021/wiki/Weekly-Effort)
 * [Research](https://github.com/kburakozer/SWE573-2021/wiki/Research)
 * [Requirement Elicitation](https://github.com/kburakozer/SWE573-2021/wiki/Requirement-Elicitation)
-* [Requirement Validation & Scenarios](https://github.com/kburakozer/SWE573-2021/wiki/Requirement-Validation)
+* [Requirement Validation & Scenarios](https://github.com/kburakozer/SWE573-2021/wiki/Requirement-Validation-&-Scenarios)
 * [Software Requirement Specification v.1](https://github.com/kburakozer/SWE573-2021/wiki/Software-Requirement-Specification-v.1)
 
 
