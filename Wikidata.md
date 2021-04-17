@@ -5,12 +5,19 @@ Wikidata has its own query service called Sparql which offers users a convenient
 Example of a query is presented below.
 
 ```
-#Cats
+#American Journalist
 SELECT ?item ?itemLabel 
 WHERE 
 {
   # Item property value
-  ?item wdt:P31 wd:Q146. # all the items that have the instance of with value of house cat.
+  ?item wdt:P31 wd:Q5. # all the items that have the instance of with value of human.
+  ?item wdt:P27 wd:Q30 .# and who are us citizens
+  ?item wdt:P106 wd:Q1930187 .# and who are us journalist
+  MINUS {
+  ?item wdt:P19 wd:Q1297 # who were born in chicago
+  
+  }
+        
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
 }
 ```
