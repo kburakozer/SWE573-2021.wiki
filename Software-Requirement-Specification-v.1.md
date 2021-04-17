@@ -41,6 +41,10 @@ Requirements
         10.3 The user shall save the document so that s/he can access to the same document later.
     11. Signed-in users shall follow other signed-in users.
         11.1 The system shall notify the user that the user s/he followed tagged a document.
+Interest areas
+Following
+
+
 
 
 
