@@ -2,7 +2,7 @@
 
 This project will be about querying medical literature via a free search engine named “Pubmed”. Users can search documents by using keywords and retrieve abstracts and references on the topics of medical science. The aim of the project is to implement an application via which users can make queries on “Pubmed” about topics on medical science.
 
-# **Requirements **
+# **Requirements**
 
 1. User shall create account using a valid e-mail address and password.  
 1.1 The system shall create new account only if the e-mail address has not been used already. (non-functional)  
@@ -86,3 +86,16 @@ Seda Yardimci is a medical student who studies neurology at a reputable universi
 
 # **MOCKUPS**
 
+## Home Page
+![Home](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Home.JPG)
+
+## **Search Page**
+![Search Page](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Search_Page.JPG)
+
+## **Advanced Search**
+![Advanced Search1](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Advanced%20search%201.JPG)
+
+## **Advanced Search**
+![Advanced Search 2](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Advanced%20search%202JPG.JPG)
+
+## **Advanced Search**
