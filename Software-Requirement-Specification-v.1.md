@@ -8,7 +8,9 @@ This project will be about querying medical literature via a free search engine 
 1.1 The system shall create new account only if the e-mail address has not been used already. (non-functional)  
 1.2 The system shall compare the password provided by the user with the minimum requirements for the password.  
 1.3 The system shall alert the user when the password entered by the user does not comply with the password requirements.  
-1.4 The system shall create the account for the user.  
+1.4 The password shall include at least one uppercase character. (non-functional)  
+1.5 The password shall be at least 6 character long. (non-functional)  
+1.6 The system shall create the account for the user.  
 2. The user shall login the system by using her/his account name and the password.  
 2.1 The user shall change the password via profile page.  
 2.2 The user shall request password change if s/he forgets the password.  
@@ -17,7 +19,7 @@ This project will be about querying medical literature via a free search engine 
 4.1 The system shall finalize sign up process after the admin approves the request.  
 5. Premium users shall use tagging feature of the system.  
 6. User shall create semantic tags on the document if s/he is signed in.  
-6.1 The system shall ask the user if s/he wants to tag the document.  
+6.1 The system shall include a button for the user if s/he wants to tag the document.  
 6.2 The system shall allow only the authorized users to tag documents. (non-functional)  
 6.3 The user shall associate semantic tags with URL from wikidata.  
 6.4 User shall create a tag without associating it with wikidata.  
@@ -25,22 +27,26 @@ This project will be about querying medical literature via a free search engine 
 6.6 The user shall delete the tag.  
 6.7 The user shall change the URL associated with the tag.  
 7. User shall make queries by using keywords.  
-7.1 The system shall search the keyword as a whole without separating the words and searching each word separately. (e.g “left amygdala”).  
+7.1 The system shall search the keyword as a whole without searching each word separately. (e.g “left amygdala”).  
 7.2 User shall make advanced search by using title, abstract, authors or tags.  
 7.3 User shall filter the results according to publication year.  
 8. The system shall show the results to the user.  
 8.1 Each result shall include the authors and publication year.  
-8.2 Each result shall show the abstract.  
-8.3 The abstract shown in the search page shall be limited to 150 characters. (Non-functional)  
+8.2 Each result shall show the abstract of the document.  
+8.3 The abstract shown in the search page shall be limited to 200 characters. (Non-functional)  
 8.4 The system shall show the total number of the results associated with the search.  
 9. User shall save the search results if s/he is signed in.  
-9.1 The user shall access to the previous search results that s/he saved.  
+9.1 The user shall access the previous search results that s/he saved.  
 10. The user shall click the search results.  
 10.1 Document page shall display the author and publication year.  
 10.2 The document page shall display the abstract of the document.  
-10.3 The user shall save the document so that s/he can access to the same document later.  
-11. Signed-in users shall follow other signed-in users.  
-11.1 The system shall notify the user that the user s/he followed tagged a document.  
+10.3 The user shall save the document so that s/he can access to the same document later.   
+11 The user shall access the profile page of other users.  
+11.1 Signed-in users shall follow other signed-in users.    
+11.2 The system shall notify the user that the user s/he followed tagged a document.  
+11.3 The user shall see the tags of other people.  
+11.4 The user shall see whom other user follows.  
+
   
   
 # **SCENARIOS**
