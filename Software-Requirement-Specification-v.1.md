@@ -40,9 +40,9 @@ This project will be about querying medical literature via a free search engine 
 10. The user shall click the search results.  
 10.1 Document page shall display the author and publication year.  
 10.2 The document page shall display the abstract of the document.  
-10.3 The user shall save the document so that s/he can access to the same document later.   
-11 The user shall access the profile page of other users.  
-11.1 Signed-in users shall follow other signed-in users.    
+10.3 The user shall save the document so that s/he can access to the same document later.  
+11. The user shall access the profile page of other users.  
+11.1 Signed-in users shall follow other signed-in users.  
 11.2 The system shall notify the user that the user s/he followed tagged a document.  
 11.3 The user shall see the tags of other people.  
 11.4 The user shall see whom other user follows.  
