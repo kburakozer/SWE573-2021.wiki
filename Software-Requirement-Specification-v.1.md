@@ -98,4 +98,14 @@ Seda Yardimci is a medical student who studies neurology at a reputable universi
 ## **Advanced Search**
 ![Advanced Search 2](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Advanced%20search%202JPG.JPG)
 
-## **Advanced Search**
+## **Document Page**
+![Document Page](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Document%20Page.JPG)
+
+## **Tagging Page**
+![Tagging](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Tagging.JPG)
+
+## **Other Profiles**
+![Other Profiles](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Other%20Profiles.JPG)
+
+## **Profiles**
+![Profile Page & Following](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Follow.JPG)
