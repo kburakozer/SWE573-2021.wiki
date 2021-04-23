@@ -14,8 +14,8 @@ This project will be about querying medical literature via a free search engine 
 2. The user shall login the system by using her/his account name and the password.  
 2.1 The user shall change the password via profile page.  
 2.2 The user shall request password change if s/he forgets the password.  
-3. The system shall offer premium account apart from basic account.  
-4. The system shall allow admins to evaluate the premium account request of new users.  
+3. The system shall offer registered account apart from basic account to be able to tag documents.  
+4. The system shall allow admins to evaluate the registered account request of new users.  
 4.1 The system shall finalize sign up process after the admin approves the request.  
 5. Premium users shall use tagging feature of the system.  
 6. User shall create semantic tags on the document if s/he is signed in.  
