@@ -17,7 +17,7 @@ This project will be about querying medical literature via a free search engine 
 3. The system shall offer registered account apart from basic account to be able to tag documents.  
 4. The system shall allow admins to evaluate the registered account request of new users.  
 4.1 The system shall finalize sign up process after the admin approves the request.  
-5. Premium users shall use tagging feature of the system.  
+5. Registered users shall use tagging feature of the system.  
 6. User shall create semantic tags on the document if s/he is signed in.  
 6.1 The system shall include a button for the user if s/he wants to tag the document.  
 6.2 The system shall allow only the authorized users to tag documents. (non-functional)  
