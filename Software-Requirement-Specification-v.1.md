@@ -3,7 +3,7 @@
 This project will be about querying medical literature via a free search engine named “Pubmed”. Users can search documents by using keywords and retrieve abstracts and references on the topics of medical science. The aim of the project is to implement an application via which users can make queries on “Pubmed” about topics on medical science.
 
 # **Requirements**
-
+## **Sign-up**
 1. User shall create account using a valid e-mail address and password.  
 1.1 The system shall create new account only if the e-mail address has not been used already. (non-functional)  
 1.2 The system shall compare the password provided by the user with the minimum requirements for the password.  
@@ -17,6 +17,7 @@ This project will be about querying medical literature via a free search engine 
 3. The system shall offer registered account apart from basic account to be able to tag documents.  
 4. The system shall allow admins to evaluate the registered account request of new users.  
 4.1 The system shall finalize sign up process after the admin approves the request.  
+## **Tagging**
 5. Registered users shall use tagging feature of the system.  
 6. User shall create semantic tags on the document if s/he is signed in.  
 6.1 The system shall include a button for the user if s/he wants to tag the document.  
@@ -26,6 +27,7 @@ This project will be about querying medical literature via a free search engine 
 6.5 The system shall allow users to tag a document with more than one label.  
 6.6 The user shall delete the tag.  
 6.7 The user shall change the URL associated with the tag.  
+## **Search**
 7. User shall make queries by using keywords.  
 7.1 The system shall search the keyword as a whole without searching each word separately. (e.g “left amygdala”).  
 7.2 User shall make advanced search by using title, abstract, authors or tags.  
@@ -40,7 +42,8 @@ This project will be about querying medical literature via a free search engine 
 10. The user shall click the search results.  
 10.1 Document page shall display the author and publication year.  
 10.2 The document page shall display the abstract of the document.  
-10.3 The user shall save the document so that s/he can access to the same document later.  
+10.3 The user shall save the document so that s/he can access to the same document later. 
+## **Following** 
 11. The user shall access the profile page of other users.  
 11.1 Signed-in users shall follow other signed-in users.  
 11.2 The system shall notify the user that the user s/he followed tagged a document.  
