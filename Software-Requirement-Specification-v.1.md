@@ -39,7 +39,7 @@ This project will be about querying medical literature via a free search engine 
 8.4 The system shall show the total number of the results associated with the search.  
 9. User shall save the search results if s/he is signed in.  
 9.1 The user shall access the previous search results that s/he saved.  
-10. The user shall click the search results.  
+10. The user shall click the search results to see the document detail.  
 10.1 Document page shall display the author and publication year.  
 10.2 The document page shall display the abstract of the document.  
 10.3 The user shall save the document so that s/he can access to the same document later. 
