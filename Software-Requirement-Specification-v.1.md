@@ -46,7 +46,7 @@ This project will be about querying medical literature via a free search engine 
 ## **Following** 
 11. The user shall access the profile page of other users.  
 11.1 Signed-in users shall follow other signed-in users.  
-11.2 The system shall notify the user that the user s/he followed tagged a document.  
+11.2 The user shall see the recent activities of the user s/he followed.
 11.3 The user shall see the tags of other people.  
 11.4 The user shall see whom other user follows.  
 
