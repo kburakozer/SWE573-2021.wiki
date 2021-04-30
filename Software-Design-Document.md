@@ -8,3 +8,6 @@
 
 ## **Follow**
 ![Use case_Follow](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Use_case-Follow.jpg)
+
+# **Class Diagram**
+![Class diagram](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Class.jpg)
