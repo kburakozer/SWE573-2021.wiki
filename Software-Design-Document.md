@@ -1,10 +1,10 @@
 # **Use Case Diagram**
 
-![Use case diagram](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Use_case.jpg)
+## **Search**
+![Use case_Search](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Use_case-Search.jpg)
 
+## **Tag**
+![Use case_Tag](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Use_case-Tag.jpg)
 
-# **UML Class Diagram**
-![Class Diagram](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Class.jpg)
-
-# **Sequence Diagram**
-![Sequence Diagram](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Sequence.jpg)
+## **Follow**
+![Use case_Follow](https://github.com/kburakozer/SWE573-2021/blob/main/mockup/Use_case-Follow.jpg)
