@@ -9,10 +9,10 @@ This project will be about querying medical literature via a free search engine 
 1.2	The system shall compare the password provided by the user with the minimum requirements for the password.  
 1.3	The system shall alert the user when the password entered by the user does not comply with the password requirements.  
 2.	The system shall offer premium account apart from basic account.  
-3.	The system shall allow admins to evaluate the premium account+ request of new users.  
+3.	The system shall allow admins to evaluate the premium account request of new users.  
 3.1	The system shall finalize sign up process after the admin approves the request.  
 4.	Premium users shall be able to use tagging feature of the system.  
-5.	User shall make queries on “Submed” by using keywords.  
+5.	User shall make queries on “Pubmed” by using keywords.  
 6.	The system shall search the keyword as a whole without separating the words within the keyword. (“left amygdala”)  
 7.	User shall be able to filter the query results by title, abstract, authors or keywords.  
 8.	User shall be able to search documents by using tags.  
